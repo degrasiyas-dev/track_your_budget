@@ -1,11 +1,11 @@
-# 💰 Track Your Budget
+# Track Your Budget
 
 Track Your Budget is a simple and user-friendly mobile application built using Flutter.  
 This app allows users to record income and expenses, monitor their total balance, and manage their daily finances efficiently.
 
 ---
 
-## 📱 Project Description
+## Project Description
 
 This application was developed as a group project for academic purposes.  
 The goal of the project is to create a functional budgeting app that demonstrates CRUD operations, state management, and clean UI design using Flutter.
